@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Report an Issue - FixMyCampus</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Report an Issue</h2>
+    <form id="issueForm">
+      <label for="indexNumber">Index Number</label>
+      <input type="text" id="indexNumber" required pattern="UEB\d{7}" placeholder="e.g. UEB1234567">
+
+      <label for="school">School</label>
+      <select id="school" required>
+        <option value="">Select School</option>
+        <option value="sciences">School of Sciences</option>
+        <option value="engineering">School of Engineering</option>
+        <option value="natural">School of Natural Resources</option>
+        <option value="management">School of Management Sciences & Law</option>
+      </select>
+
+      <label for="program">Program</label>
+      <select id="program" required>
+        <option value="">Select Program</option>
+      </select>
+
+      <label for="level">Level</label>
+      <select id="level" required>
+        <option value="">Select Level</option>
+        <option>100</option>
+        <option>200</option>
+        <option>300</option>
+        <option>400</option>
+      </select>
+
+      <label for="category">Category</label>
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option>LECTURE HALLS</option>
+        <option>LABS</option>
+        <option>LIBRARY</option>
+        <option>CLINIC</option>
+        <option>AUDITORIUM</option>
+        <option>HALL 1</option>
+        <option>HALL 2</option>
+        <option>ADMINISTRATION</option>
+        <option>OTHERS</option>
+      </select>
+
+      <label for="issueType">Issue</label>
+      <select id="issueType" required>
+        <option value="">Select Issue</option>
+        <option>Chairs</option>
+        <option>Tables</option>
+        <option>Lights</option>
+        <option>Fans</option>
+        <option>Electricity</option>
+        <option>Water</option>
+        <option>Doors</option>
+        <option>Projectors</option>
+        <option>WiFi</option>
+        <option>Sanitation</option>
+        <option>Others</option>
+      </select>
+
+      <label for="details">Additional Details</label>
+      <textarea id="details" placeholder="Optional: Specific location or more info..."></textarea>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
